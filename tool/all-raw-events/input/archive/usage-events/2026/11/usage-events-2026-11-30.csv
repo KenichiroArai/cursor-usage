@@ -1,0 +1,5 @@
+Date,Cloud Agent ID,Automation ID,Kind,Model,Max Mode,Input (w/ Cache Write),Input (w/o Cache Write),Cache Read,Output Tokens,Total Tokens,Cost
+"2026-11-30T14:54:46.456Z","","","Included","auto","No","","","","","","Free"
+"2026-11-30T14:54:40.672Z","","","Included","auto","No","0","17149","19584","702","37435","Included"
+"2026-11-30T14:49:46.190Z","","","Included","auto","No","0","11278","34432","382","46092","Included"
+"2026-11-30T14:43:21.697Z","","","Included","auto","No","0","67188","195584","3731","266503","Included"

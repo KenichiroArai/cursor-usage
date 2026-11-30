@@ -1,4 +1,8 @@
 Date,Kind,Model,Max Mode,Input (w/ Cache Write),Input (w/o Cache Write),Cache Read,Output Tokens,Total Tokens,Cost
+2026-11-30T14:54:46.456Z,Included,auto,No,,,,,,Free
+2026-11-30T14:54:40.672Z,Included,auto,No,0,17149,19584,702,37435,Included
+2026-11-30T14:49:46.190Z,Included,auto,No,0,11278,34432,382,46092,Included
+2026-11-30T14:43:21.697Z,Included,auto,No,0,67188,195584,3731,266503,Included
 2026-11-29T15:06:59.680Z,Included,auto,No,,,,,,Free
 2026-11-29T15:06:58.158Z,Included,auto,No,0,4172,608128,570,612870,Included
 2026-11-29T15:00:20.697Z,Included,auto,No,0,146877,1674496,14256,1835629,Included
