@@ -1,4 +1,23 @@
 Date,Kind,Model,Max Mode,Input (w/ Cache Write),Input (w/o Cache Write),Cache Read,Output Tokens,Total Tokens,Cost
+2026-12-01T15:26:35.743Z,Included,auto,No,0,61934,131328,2466,195728,Included
+2026-12-01T15:11:59.885Z,Included,auto,No,,,,,,Free
+2026-12-01T15:11:31.783Z,Included,auto,No,0,171072,1177856,12003,1360931,Included
+2026-12-01T15:04:07.539Z,Included,auto,No,,,,,,Free
+2026-12-01T15:04:05.138Z,Included,auto,No,0,318624,322816,4153,645593,Included
+2026-12-01T14:54:03.286Z,Included,auto,No,,,,,,Free
+2026-12-01T14:53:46.225Z,Included,auto,No,0,51993,3215232,12092,3279317,Included
+2026-12-01T14:41:55.102Z,Included,auto,No,,,,,,Free
+2026-12-01T14:41:52.826Z,Included,auto,No,0,172041,522368,1344,695753,Included
+2026-12-01T14:35:02.085Z,Included,auto,No,,,,,,Free
+2026-12-01T14:34:59.814Z,Included,auto,No,0,1908,339584,320,341812,Included
+2026-12-01T14:02:28.024Z,Included,auto,No,0,167111,4088704,56160,4311975,Included
+2026-12-01T13:56:33.084Z,Included,auto,No,,,,,,Free
+2026-12-01T13:55:57.336Z,Included,auto,No,0,2969,123008,2975,128952,Included
+2026-12-01T13:55:27.597Z,Included,auto,No,0,3068,57728,278,61074,Included
+2026-12-01T13:55:11.316Z,Included,auto,No,0,4170,53632,428,58230,Included
+2026-12-01T13:53:28.290Z,Included,composer-2.5-fast,No,0,20321,132544,7640,160505,Included
+2026-12-01T13:53:26.533Z,Included,composer-2.5-fast,No,0,82762,235264,6945,324971,Included
+2026-12-01T13:53:10.889Z,Included,auto,No,0,53826,358016,8712,420554,Included
 2026-11-30T14:54:46.456Z,Included,auto,No,,,,,,Free
 2026-11-30T14:54:40.672Z,Included,auto,No,0,17149,19584,702,37435,Included
 2026-11-30T14:49:46.190Z,Included,auto,No,0,11278,34432,382,46092,Included
