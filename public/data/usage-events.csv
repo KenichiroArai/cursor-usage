@@ -1,4 +1,10 @@
 Date,Kind,Model,Max Mode,Input (w/ Cache Write),Input (w/o Cache Write),Cache Read,Output Tokens,Total Tokens,Cost
+2026-12-06T15:30:27.257Z,Included,auto,No,0,61355,164480,3202,229037,Included
+2026-12-06T15:03:06.545Z,Included,auto,No,0,208517,9735936,56660,10001113,Included
+2026-12-06T15:00:32.452Z,Included,auto,No,0,10825,235776,3126,249727,Included
+2026-12-06T14:57:49.404Z,Included,gpt-5.6-sol-high,No,110250,24,458375,9589,578238,Included
+2026-12-06T14:57:30.307Z,Included,auto,No,0,40100,143360,5907,189367,Included
+2026-12-06T14:43:46.298Z,Included,auto,No,0,45735,180736,4374,230845,Included
 2026-12-04T15:01:56.058Z,Included,cursor-grok-4.5-high,No,,,,,,Free
 2026-12-04T15:01:54.556Z,Included,auto,No,0,3096,125696,1655,130447,Included
 2026-12-04T15:00:35.929Z,Included,auto,No,0,43719,118784,823,163326,Included
